@@ -71,13 +71,6 @@ export interface FriendLink {
 
 export const SOURCE_ORIGIN = "https://www.crewcn.com";
 
-export const QUICK_TABS: NavItem[] = [
-  { label: "最新船员招聘", href: "https://www.crewcn.com/qyzp/" },
-  { label: "最新船员求职", href: "https://www.crewcn.com/hyrencai/" },
-  { label: "招聘企业注册", href: "https://www.crewcn.com/comp/reg.asp" },
-  { label: "船员求职注册", href: "https://www.crewcn.com/pers/reg.asp" },
-];
-
 export const NAV_ITEMS: NavItem[] = [
   { label: "本站首页", href: "/" },
   { label: "船员招聘", href: "https://www.crewcn.com/qyzp/", title: "船员招聘信息" },
