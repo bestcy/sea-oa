@@ -1,0 +1,735 @@
+{
+  "total": 91,
+  "ok": 91,
+  "failed": 0,
+  "assets": [
+    {
+      "source": "https://image.crewcn.com/index.files/searchbar228.gif",
+      "local": "/sites/crewcn/index.files/searchbar228.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 7745,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/daoh1.gif",
+      "local": "/sites/crewcn/images/daoh1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 1052,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/rightleft.gif",
+      "local": "/sites/crewcn/images/rightleft.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 293,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/daoh.gif",
+      "local": "/sites/crewcn/images/daoh.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 158,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/rightbg.gif",
+      "local": "/sites/crewcn/images/rightbg.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 152,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/image/bg2005_11.gif",
+      "local": "/sites/crewcn/image/bg2005_11.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 1625,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/index.files/body_bg1.png",
+      "local": "/sites/crewcn/index.files/body_bg1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4932,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/topbod.gif",
+      "local": "/sites/crewcn/images/topbod.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 24215,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/rightright.gif",
+      "local": "/sites/crewcn/images/rightright.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 283,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/gonggao.gif",
+      "local": "/sites/crewcn/images/gonggao.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 1843,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/index.files/defaultbar1.gif",
+      "local": "/sites/crewcn/index.files/defaultbar1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 152,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/yqlj.gif",
+      "local": "/sites/crewcn/images/yqlj.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 1392,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/Dian.gif",
+      "local": "/sites/crewcn/images/Dian.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 43,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/rightbg3.gif",
+      "local": "/sites/crewcn/images/rightbg3.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 905,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/ding.gif",
+      "local": "/sites/crewcn/images/ding.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 468,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/huiyuan.gif",
+      "local": "/sites/crewcn/images/huiyuan.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 1829,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/yqlj1.gif",
+      "local": "/sites/crewcn/images/yqlj1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 174,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/image/bottom.gif",
+      "local": "/sites/crewcn/image/bottom.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 1230,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/list-bottom-bar.png",
+      "local": "/sites/crewcn/images/list-bottom-bar.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1517,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/image/logo.gif",
+      "local": "/sites/crewcn/image/logo.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 6469,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/188.gif",
+      "local": "/sites/crewcn/images/188.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 1333,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/gg_index_top01-1.jpg",
+      "local": "/sites/crewcn/ad/gg_index_top01-1.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 64416,
+      "ok": true
+    },
+    {
+      "source": "https://www.crewcn.com/imgchk/validatecode.asp",
+      "local": "/sites/crewcn/images/validatecode.png",
+      "status": 200,
+      "contentType": "image/BMP",
+      "bytes": 1254,
+      "ok": true
+    },
+    {
+      "source": "https://www.crewcn.com/imgchk/validatecode.asp?t=",
+      "local": "/sites/crewcn/images/validatecode.png",
+      "status": 200,
+      "contentType": "image/BMP",
+      "bytes": 1254,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/more8.gif",
+      "local": "/sites/crewcn/images/more8.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 503,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/bjdfah-.gif",
+      "local": "/sites/crewcn/ad/bjdfah-.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 10864,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/login/images/qyqqz.gif",
+      "local": "/sites/crewcn/login/images/qyqqz.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 3048,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/qzxrxnew1-1.gif",
+      "local": "/sites/crewcn/ad/qzxrxnew1-1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 8665,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/gdcd-1.gif",
+      "local": "/sites/crewcn/ad/gdcd-1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 5481,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/login/images/cyqqz.gif",
+      "local": "/sites/crewcn/login/images/cyqqz.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 3049,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/njkyh20201216_.gif",
+      "local": "/sites/crewcn/ad/njkyh20201216_.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 13138,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/hbhh2023.gif",
+      "local": "/sites/crewcn/ad/hbhh2023.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 11363,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/hyhszx140203.gif",
+      "local": "/sites/crewcn/ad/hyhszx140203.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 4160,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/xmzyhy-1.gif",
+      "local": "/sites/crewcn/ad/xmzyhy-1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 8184,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/web_sea.gif",
+      "local": "/sites/crewcn/images/web_sea.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 963,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/shqzcw1.gif",
+      "local": "/sites/crewcn/ad/shqzcw1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 14674,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/dlzyhylw.gif",
+      "local": "/sites/crewcn/ad/dlzyhylw.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 6095,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/lngynew230.gif",
+      "local": "/sites/crewcn/ad/lngynew230.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 8862,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/adzz.gif",
+      "local": "/sites/crewcn/ad/adzz.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 5642,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/whht2026-.gif",
+      "local": "/sites/crewcn/ad/whht2026-.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 25188,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/whhy141213-1.gif",
+      "local": "/sites/crewcn/ad/whhy141213-1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 4740,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/zjcxhy.gif",
+      "local": "/sites/crewcn/ad/zjcxhy.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 5875,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/whhyzj.gif",
+      "local": "/sites/crewcn/ad/whhyzj.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 10620,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/whhxh0616-1.gif",
+      "local": "/sites/crewcn/ad/whhxh0616-1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 5374,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/bjxys100913.gif",
+      "local": "/sites/crewcn/ad/bjxys100913.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 5253,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/xhhcwfj.gif",
+      "local": "/sites/crewcn/ad/xhhcwfj.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 10823,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/ytaycb1-1.gif",
+      "local": "/sites/crewcn/ad/ytaycb1-1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 9876,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/gltczg-3.gif",
+      "local": "/sites/crewcn/ad/gltczg-3.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 36118,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/zshx140625-1.gif",
+      "local": "/sites/crewcn/ad/zshx140625-1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 5586,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/dehcw.gif",
+      "local": "/sites/crewcn/ad/dehcw.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 6366,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/qdsx140107-1.gif",
+      "local": "/sites/crewcn/ad/qdsx140107-1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 4336,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/lnszdxcw.gif",
+      "local": "/sites/crewcn/ad/lnszdxcw.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 4020,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/nbhy120516-.gif",
+      "local": "/sites/crewcn/ad/nbhy120516-.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 5245,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/qdhlf110503_1.gif",
+      "local": "/sites/crewcn/ad/qdhlf110503_1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 7222,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/jswl-.gif",
+      "local": "/sites/crewcn/ad/jswl-.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 6436,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/yjbfg-1.gif",
+      "local": "/sites/crewcn/ad/yjbfg-1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 4673,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/xmxnx140309-1.gif",
+      "local": "/sites/crewcn/ad/xmxnx140309-1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 7058,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/zsdfcy-1.gif",
+      "local": "/sites/crewcn/ad/zsdfcy-1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 5588,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/whydcb.gif",
+      "local": "/sites/crewcn/ad/whydcb.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 6586,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/gzzhlw.gif",
+      "local": "/sites/crewcn/ad/gzzhlw.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 5224,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/whqzh111227.gif",
+      "local": "/sites/crewcn/ad/whqzh111227.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 7197,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/qdjzht.gif",
+      "local": "/sites/crewcn/ad/qdjzht.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 8660,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/ntsh111018-1.gif",
+      "local": "/sites/crewcn/ad/ntsh111018-1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 8778,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/shhj.gif",
+      "local": "/sites/crewcn/ad/shhj.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 4057,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/hbkhcw_1-.gif",
+      "local": "/sites/crewcn/ad/hbkhcw_1-.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 6390,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/gdrghy.gif",
+      "local": "/sites/crewcn/ad/gdrghy.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 5959,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/dlgjhs140112.gif",
+      "local": "/sites/crewcn/ad/dlgjhs140112.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 3536,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/drrl.gif",
+      "local": "/sites/crewcn/ad/drrl.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 7893,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/ytsycw.gif",
+      "local": "/sites/crewcn/ad/ytsycw.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 5841,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/nbdzhhy-1.gif",
+      "local": "/sites/crewcn/ad/nbdzhhy-1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 5838,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/whwlhy.gif",
+      "local": "/sites/crewcn/ad/whwlhy.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 11263,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/lnhh.gif",
+      "local": "/sites/crewcn/ad/lnhh.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 6848,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/sxjsh-1.gif",
+      "local": "/sites/crewcn/ad/sxjsh-1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 5718,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/dlmy0623-1.gif",
+      "local": "/sites/crewcn/ad/dlmy0623-1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 6376,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/shhy.gif",
+      "local": "/sites/crewcn/ad/shhy.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 4514,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/gzhyhs.gif",
+      "local": "/sites/crewcn/ad/gzhyhs.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 4791,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/whhr.gif",
+      "local": "/sites/crewcn/ad/whhr.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 5456,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/star.gif",
+      "local": "/sites/crewcn/images/star.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 1214,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/znrh1217.gif",
+      "local": "/sites/crewcn/ad/znrh1217.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 4904,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/ad12-1.gif",
+      "local": "/sites/crewcn/ad/ad12-1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 33911,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/arrow_01.gif",
+      "local": "/sites/crewcn/images/arrow_01.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 49,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/zhuye.gif",
+      "local": "/sites/crewcn/images/zhuye.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 643,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/tz_wlbj.gif",
+      "local": "/sites/crewcn/images/tz_wlbj.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 2580,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/qq.gif",
+      "local": "/sites/crewcn/images/qq.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 400,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/shouc.gif",
+      "local": "/sites/crewcn/images/shouc.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 655,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/ad/ad-1.gif",
+      "local": "/sites/crewcn/ad/ad-1.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 16160,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/ga.png",
+      "local": "/sites/crewcn/images/ga.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 19256,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/mls.gif",
+      "local": "/sites/crewcn/images/mls.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 543,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/ind.gif",
+      "local": "/sites/crewcn/images/ind.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 1537,
+      "ok": true
+    },
+    {
+      "source": "https://www.crewcn.com/favicon.ico",
+      "local": "/sites/crewcn/favicon.ico",
+      "status": 200,
+      "contentType": "image/x-icon",
+      "bytes": 4286,
+      "ok": true
+    },
+    {
+      "source": "https://image.crewcn.com/images/returnTop.gif",
+      "local": "/sites/crewcn/images/returnTop.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 291,
+      "ok": true
+    }
+  ]
+}

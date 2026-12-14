@@ -1,0 +1,434 @@
+a:link {color:#555555;text-decoration: none}
+a:visited {color:#555555;text-decoration: none}
+a:hover {color:#FF0000;}
+a:active {color:#009900;}
+
+/*html{
+background:#000000;
+filter: grayscale(100%);
+-webkit-filter: grayscale(100%);
+-moz-filter: grayscale(100%);
+-ms-filter: grayscale(100%);
+-o-filter: grayscale(100%);
+filter:progid:DXImageTransform.Microsoft.BasicImage(grayscale=1);
+} */
+body {
+/*2012春节开始
+background:url(/images/newyear2012.gif) repeat-x #930800;
+background-position: center top;
+padding-top: 62px;
+    2012春节结束*/
+background:url(/index.files/body_bg1.png) repeat-x #EAF1F9;
+/*background:url(/index.files/body_bg1-2.png) repeat-x #EAF1F9; */
+/*单色background:url(/index.files/body_bg.png) repeat-x #EAF1F9;*/
+
+	}
+body,div,td,p,select,input{
+    margin: 0;
+    padding: 0;
+	/*春节临时取消padding: 0;*/
+	font-family: "新宋体";
+	font-size: 12px;
+	color: #555555;
+	table-layout:fixed;
+	word-break:break-all;
+	}
+/*#indexhome{background:url(/images/2011newyear1.gif) top center no-repeat; padding-top:75px;background-color:#940300;}  */
+.m1{
+    width:120px;
+	height:28px;
+	padding:7px 1px;
+    text-align:center;
+    background-repeat:no-repeat;
+	background-image:url(/image/bg2005_11.gif);
+    font-weight: bold
+}
+.m1 a:link {
+	color: #0072E3;
+	text-decoration: none;
+}
+.m1 a:visited {
+	text-decoration: none;
+	color: #0072E3;
+}
+.m1 a:hover {
+	color: #0072E3;
+	text-decoration: none;
+}
+.m1 a:active {
+	text-decoration: none;
+	color: #0072E3;
+}
+.lgz {
+  font-size: 12px;
+  color: #999999
+}
+
+.dh{
+    height:34px;
+    text-align:center;
+    font-family: "新宋体";
+    font-size: 14px;
+    letter-spacing:2px;
+    background-repeat : repeat-x;
+	background-image:url(/images/daoh.gif);
+  font-weight: bold
+}
+
+.dh a:link {
+	color: #FFFFFF;
+	text-decoration: none;
+}
+.dh a:visited {
+	text-decoration: none;
+	color: #FFFFFF;
+}
+.dh a:hover {
+	color: #BEBEBE;
+	text-decoration: underline;
+}
+.dh a:active {
+	text-decoration: none;
+	color: #FF6666;
+}
+.dhk{
+    width: 9px;
+    height:34px;
+    background-repeat: repeat-x;
+	background-image:url(/images/daoh1.gif);
+}
+.m2{color:#00538A;font-family: "新宋体";font-size: 15px;}
+.m{font-family : "新宋体";
+	font-size : 13px;
+	font-weight : bold;
+	color : #00538A;
+
+}
+.c{font-size:14.8px}
+.input2{  text-decoration: none; font-family: "新宋体"; line-height: 14px; font-size: 9pt; background-color:#FF9900; border: 1px #B0266D dashed;}
+.input1 {BORDER-BOTTOM: #666666 1px solid; BORDER-LEFT: #666666 1px solid; BORDER-RIGHT: #666666 1px solid; BORDER-TOP: #666666 1px solid; FONT-FAMILY: "新宋体"; FONT-SIZE: 9pt}
+.unnamed1 {
+	FONT-SIZE: 12px; LINE-HEIGHT: 17px
+}
+
+.unnamed2 {
+	FONT-SIZE: 12px; LINE-HEIGHT: 20px;padding:2px;
+}
+.font1{
+	font-size: 12px; color: Red;
+}
+.img {
+border:1px solid #000;
+}
+.form {
+vertical-align:middle;
+height:21px;
+}
+.formsh {
+vertical-align:middle;
+float:none;
+    height:18px;
+    width:118px;
+    font-family: Arial;
+	color:#005FEC;
+    font-weight:bold;
+}
+.input{
+    vertical-align:middle;
+    height:17px;
+    border:1px solid #BFDFFF;
+	background:#ffffff;
+    font-family: Arial;
+	color:#005FEC;
+    font-weight:bold;
+
+}
+
+.inputa {
+	font-size: 12px;
+	text-align: center;
+	vertical-align: middle;
+    /*background-repeat:no-repeat;*/
+    /*background-image: url(images/bot_03.gif); */
+    height: 22px;
+	width: 68px;
+}
+.topbo{
+    width:995px;
+	height:110px;
+	background-image:url(/images/topbod.gif);
+}
+.searimg{
+    width:228px;
+	height:61px;
+	background-image:url(/index.files/searchbar228.gif);
+}
+.table1 {
+	border-width : 1px;
+	border-top-width : 1px;
+	border-left-width : 1px;
+	border-right-width : 1px;
+	border-bottom-width : 1px;
+	border-color : #AAD5FF;
+	border-style : solid;
+}
+.table2 {
+	border-width : 1px;
+	border-top-width : 0px;
+	border-left-width : 1px;
+	border-right-width : 1px;
+	border-bottom-width : 1px;
+	border-color : #AAD5FF;
+	border-style : solid;
+}
+.table3 {
+	border-width : 1px;
+	border-top-width : 1px;
+	border-left-width : 1px;
+	border-right-width : 1px;
+	border-bottom-width : 1px;
+	border-color : #CEE7FF;
+	border-style : solid;
+}
+.nl7 {
+    width:369px;
+    height:26px;
+    vertical-align:top;
+    padding-left:7px;
+    background-image:url(/images/rightbg.gif);
+    text-align: left;
+}
+.nlft {
+    width:3px;
+    height:26px;
+    background-image:url(/images/rightleft.gif);
+}
+.nrgt {
+    width:3px;
+    height:26px;
+    background-image:url(/images/rightright.gif);
+}
+.nt2 {
+    width:90px;
+    height:21px;
+    padding-top:5px;
+    background-repeat:no-repeat;
+    background-image:url(/images/rightbg3.gif);
+    text-align: center;
+    font-weight : bold;
+    color: #FFFFFF
+}
+.nttd{
+ height:21px;
+ text-align: left;
+}
+
+.ad8l{
+    width: 50%;
+    height:68px;
+    text-align:left;
+}
+.ad8r{
+    width: 50%;
+    height:68px;
+    text-align:right;
+}
+.ad1{
+    height:58px;
+	text-align:center;
+}
+.adz{
+    height:66px;
+	text-align:center;
+}
+.tj {
+
+  text-align: center;
+}
+.x {
+	color:#FF0606;
+    font-size: 9pt;
+    font-family: "新宋体";
+}
+.inggao {
+  height: 25px;
+  text-align: left
+}
+.unend {
+/* font-family: Tahoma,Arial; */
+font-family: "新宋体";
+ font-size: 12px;
+  line-height: 20px;
+  padding:3px;    
+}
+.inco
+ {
+  height: 21px;
+  text-align: left;
+}
+.hyck {
+background-image:url(/images/huiyuan.gif);
+}
+.newcomp {
+background-repeat : repeat-x;
+background-image:url(/images/ding.gif);
+font-size : 13px;
+font-weight : bold;
+color : #00538A;
+}
+.gggd {
+background-image:url(/images/gonggao.gif);
+font-size : 13px;
+font-weight : bold;
+color : #00538A;
+}
+.tbs {
+background-repeat : repeat-x;
+background-image:url(/index.files/defaultbar1.gif);
+}
+.dians {
+height: 1px;
+background-repeat : repeat-x;
+background-image:url(/images/Dian.gif);
+}
+.yqlj
+ {
+ width:163px;
+ height:28px;
+ background-image:url(/images/yqlj.gif);
+font-size : 13px;
+font-weight : bold;
+color : #00538A;
+}
+.yqlj1
+ {
+background-repeat : repeat-x;
+background-image:url(/images/yqlj1.gif);
+text-align: center;
+color : #FF0000;
+}
+.ljs
+ {
+height:20px;
+text-align: center;
+}
+.ljig
+ {
+height:40px;
+text-align: center;
+}
+.endig
+ {
+height:130px;
+background-repeat : repeat-x;
+background-image:url(/image/bottom.gif);
+text-align: center;
+/*font-family: Tahoma,Arial;*/
+ font-size: 12px;
+ font-family: "新宋体";
+}
+.totop {
+width: 22px;
+height: 82px;
+position: fixed;
+bottom: 20px;
+left: 50%;
+margin-left: 498px;
+/**margin-left: 497px; */
+_position: absolute;
+_top: expression(document.documentElement.scrollTop+ parseInt(document.documentElement.clientHeight) - 100);
+z-index: 100
+}
+.topads
+ {
+ margin:0px auto; overflow:hidden; text-align:center; top:0px; margin-top:0px; margin-bottom:0px;
+}
+/*底部注册*/
+.bottom-bar {
+	/*display: none;*/
+	position: fixed;
+	_position: absolute;
+	bottom: 0px;
+	left:0;
+	width:100%;
+	height: 72px;
+	z-index:10009;
+}
+.bottom-bar .bottom-bar_box {
+	background:#000;
+	background:rgba(0, 0, 0, 0.8);
+ filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=75)\0;
+ filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=75);
+ *background:#004E9B;
+	width:100%;
+	padding-top: 12px;
+	height:64px;
+}
+.bottom-bar .bottom-bar_box .bottom-bar-con {
+	width:960px;
+	margin:0 auto;
+	position:relative;
+	font-family: 'Microsoft YaHei';
+}
+.bottom-bar .bottom-bar_box .bottom-bar-close {
+	position: absolute;
+	top: 0px;
+	right: 0px;
+	display: block;
+	width: 32px;
+	height: 30px;
+	background: url(/images/list-bottom-bar.png) no-repeat 0px -50px;
+	cursor: pointer;
+	opacity: 1;
+	filter: alpha(opacity=100);
+}
+.bottom-bar .bottom-bar_box .bottom-bar-con .bottom-bar-txt {
+	color: #FFFFFF;
+	font-size: 32px;
+	line-height:48px;
+	float:left;
+}
+.bottom-bar .bottom-bar_box .bottom-bar-con .bottom-bar-btn {
+	float:left;
+	display: inline-block;
+	width: 178px;
+	height: 48px;
+	line-height: 48px;
+	border: none;
+	color: #FFFFFF;
+	font-size: 18px;
+	background: url(/images/list-bottom-bar.png) no-repeat 0px 0px;
+	cursor: pointer;
+	outline: none;
+	text-decoration: none;
+	text-align:center;
+}
+.bottom-bar .bottom-bar_box .bottom-bar-con .haved {
+	float:right;
+	color:#fff;
+	font:16px/50px simsun;
+	text-decoration:underline;
+} /*底部注册结束*/
+/*顶部调研开始*/
+.dytop {
+width: 390px;
+height: 50px;
+position: absolute;
+top: 8px;
+left: 470px;
+/*margin-left: 498px;*/
+/**margin-left: 497px; */
+}
+.dsplno
+ {
+ display: none;
+}
+.boxs {
+   width:100%;position:fixed;z-index:1000;top: 0;right: 0;bottom: 0;left: 0;background:#000000;
+  filter:progid:DXImageTransform.Microsoft.Alpha(Opacity=80)\0;
+  *filter:progid:DXImageTransform.Microsoft.Alpha(Opacity=80);opacity:0.5;
+}
+.winclews {top:22%; left:50%; margin-left: -354px;z-index:1000; background-color: #ffffff; position:fixed; }
+.xl_ks{width:700px;height:350px; background-color:#FFFFFF;margin:8px; border:solid 1px #CBD1D9;}
+.xl_k_iframes{top:50%; left:50%; margin-top:165px;margin-left:360px;width:40px;background-color: #ffffff; position:fixed; font-size: 14px; font-weight: bold; line-height: 2; color: #003366; text-align: center }
+.xl_ksz{height:40px;font-size: 14px;font-weight: bold; line-height: 1.5; color: #003366; text-align: right;}

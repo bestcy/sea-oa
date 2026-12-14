@@ -1,0 +1,505 @@
+/* Scoped 1:1 stylesheet faithful to https://image.crewcn.com/css/stylesy.css?v=13 */
+
+body.crewcn-body {
+  margin: 0;
+  padding: 0;
+  background: var(--crewcn-bg-body) repeat-x #eaf1f9;
+  font-family: "新宋体", "NSimSun", "SimSun", serif;
+  font-size: 12px;
+  color: #555555;
+  line-height: normal;
+}
+
+.crewcn-root {
+  font-family: "新宋体", "NSimSun", "SimSun", serif;
+  font-size: 12px;
+  color: #555555;
+  line-height: normal;
+}
+
+/* Restore legacy XHTML Transitional box model & inline img defaults against Tailwind Preflight */
+.crewcn-root *,
+.crewcn-root *::before,
+.crewcn-root *::after {
+  box-sizing: content-box;
+  border-color: initial;
+}
+
+.crewcn-root select,
+.crewcn-root input[type="button"],
+.crewcn-root input[type="submit"] {
+  box-sizing: border-box;
+}
+
+.crewcn-root table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.crewcn-root div,
+.crewcn-root td,
+.crewcn-root p,
+.crewcn-root select,
+.crewcn-root input {
+  margin: 0;
+  padding: 0;
+  font-family: "新宋体", "NSimSun", "SimSun", serif;
+  font-size: 12px;
+  color: #555555;
+  table-layout: fixed;
+  word-break: break-all;
+}
+
+.crewcn-root img {
+  display: inline;
+  max-width: none;
+  border: 0;
+  vertical-align: baseline;
+}
+
+.crewcn-root img.align-absmiddle {
+  vertical-align: middle;
+}
+
+.crewcn-root a:link {
+  color: #555555;
+  text-decoration: none;
+}
+
+.crewcn-root a:visited {
+  color: #555555;
+  text-decoration: none;
+}
+
+.crewcn-root a:hover {
+  color: #ff0000;
+}
+
+.crewcn-root a:active {
+  color: #009900;
+}
+
+.crewcn-root .m1 {
+  width: 120px;
+  height: 28px;
+  padding: 7px 1px;
+  margin: 0 auto;
+  text-align: center;
+  background-repeat: no-repeat;
+  background-image: var(--crewcn-bg-m1);
+  font-weight: bold;
+}
+
+.crewcn-root .m1 a:link,
+.crewcn-root .m1 a:visited,
+.crewcn-root .m1 a:hover,
+.crewcn-root .m1 a:active {
+  color: #0072e3;
+  text-decoration: none;
+}
+
+.crewcn-root .lgz {
+  font-size: 12px;
+  color: #999999;
+}
+
+.crewcn-root .dh {
+  height: 34px;
+  text-align: center;
+  font-family: "新宋体", "NSimSun", "SimSun", serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  background-repeat: repeat-x;
+  background-image: var(--crewcn-bg-daoh);
+  font-weight: bold;
+}
+
+.crewcn-root .dh a:link,
+.crewcn-root .dh a:visited {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.crewcn-root .dh a:hover {
+  color: #bebebe;
+  text-decoration: underline;
+}
+
+.crewcn-root .dh a:active {
+  text-decoration: none;
+  color: #ff6666;
+}
+
+.crewcn-root .dhk {
+  width: 9px;
+  height: 34px;
+  background-repeat: repeat-x;
+  background-image: var(--crewcn-bg-daoh1);
+}
+
+.crewcn-root .m2 {
+  color: #00538a;
+  font-family: "新宋体", "NSimSun", "SimSun", serif;
+  font-size: 15px;
+}
+
+.crewcn-root .m {
+  font-family: "新宋体", "NSimSun", "SimSun", serif;
+  font-size: 13px;
+  font-weight: bold;
+  color: #00538a;
+}
+
+.crewcn-root .form {
+  vertical-align: middle;
+  height: 21px;
+  border: 1px solid #767676;
+  background-color: #ffffff;
+  border-radius: 2px;
+}
+
+.crewcn-root .formsh {
+  vertical-align: middle;
+  float: none;
+  height: 18px;
+  width: 118px;
+  font-family: Arial, sans-serif;
+  color: #005fec;
+  font-weight: bold;
+  border: 1px solid #767676;
+  background-color: #ffffff;
+  padding: 0 2px;
+}
+
+.crewcn-root .input {
+  vertical-align: middle;
+  height: 17px;
+  border: 1px solid #bfdfff;
+  background: #ffffff;
+  font-family: Arial, sans-serif;
+  color: #005fec;
+  font-weight: bold;
+  padding: 0 2px;
+}
+
+.crewcn-root .inputa {
+  font-size: 12px;
+  text-align: center;
+  vertical-align: middle;
+  height: 22px;
+  width: 68px;
+  border: 1px solid #767676;
+  background-color: #efefef;
+  color: #000000;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.crewcn-root .inputa:hover {
+  background-color: #e5e5e5;
+}
+
+.crewcn-root .topbo {
+  width: 995px;
+  height: 110px;
+  background-image: var(--crewcn-bg-topbo);
+}
+
+.crewcn-root .searimg {
+  width: 228px;
+  height: 61px;
+  background-image: var(--crewcn-bg-searimg);
+}
+
+.crewcn-root .table1 {
+  border: 1px solid #aad5ff;
+}
+
+.crewcn-root .table2 {
+  border-style: solid;
+  border-color: #aad5ff;
+  border-width: 0 1px 1px 1px;
+}
+
+.crewcn-root .table3 {
+  border: 1px solid #cee7ff;
+}
+
+.crewcn-root .nl7 {
+  width: 369px;
+  height: 26px;
+  vertical-align: top;
+  padding-left: 7px;
+  background-image: var(--crewcn-bg-rightbg);
+  text-align: left;
+}
+
+.crewcn-root .nlft {
+  width: 3px;
+  height: 26px;
+  background-image: var(--crewcn-bg-rightleft);
+}
+
+.crewcn-root .nrgt {
+  width: 3px;
+  height: 26px;
+  background-image: var(--crewcn-bg-rightright);
+}
+
+.crewcn-root .nt2 {
+  width: 90px;
+  height: 21px;
+  padding-top: 5px;
+  background-repeat: no-repeat;
+  background-image: var(--crewcn-bg-rightbg3);
+  text-align: center;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.crewcn-root .nttd {
+  height: 21px;
+  text-align: left;
+}
+
+.crewcn-root .ad8l {
+  width: 50%;
+  height: 68px;
+  text-align: left;
+}
+
+.crewcn-root .ad8r {
+  width: 50%;
+  height: 68px;
+  text-align: right;
+}
+
+.crewcn-root .ad1 {
+  height: 58px;
+  text-align: center;
+}
+
+.crewcn-root .adz {
+  height: 66px;
+  text-align: center;
+}
+
+.crewcn-root .inggao {
+  height: 25px;
+  text-align: left;
+}
+
+.crewcn-root .unend {
+  font-family: "新宋体", "NSimSun", "SimSun", serif;
+  font-size: 12px;
+  line-height: 20px;
+  padding: 3px;
+}
+
+.crewcn-root .inco {
+  height: 21px;
+  text-align: left;
+}
+
+.crewcn-root .hyck {
+  background-image: url("/sites/crewcn/images/huiyuan.gif");
+}
+
+.crewcn-root .newcomp {
+  background-repeat: repeat-x;
+  background-image: url("/sites/crewcn/images/ding.gif");
+  font-size: 13px;
+  font-weight: bold;
+  color: #00538a;
+}
+
+.crewcn-root .gggd {
+  background-image: url("/sites/crewcn/images/gonggao.gif");
+  font-size: 13px;
+  font-weight: bold;
+  color: #00538a;
+}
+
+.crewcn-root .tbs {
+  background-repeat: repeat-x;
+  background-image: var(--crewcn-bg-tbs);
+}
+
+.crewcn-root .dians {
+  height: 1px;
+  background-repeat: repeat-x;
+  background-image: var(--crewcn-bg-dians);
+}
+
+.crewcn-root .yqlj {
+  width: 163px;
+  height: 28px;
+  background-image: var(--crewcn-bg-yqlj);
+  font-size: 13px;
+  font-weight: bold;
+  color: #00538a;
+}
+
+.crewcn-root .yqlj1 {
+  background-repeat: repeat-x;
+  background-image: var(--crewcn-bg-yqlj1);
+  text-align: center;
+  color: #ff0000;
+}
+
+.crewcn-root .ljs {
+  height: 20px;
+  text-align: center;
+}
+
+.crewcn-root .endig {
+  height: 130px;
+  background-repeat: repeat-x;
+  background-image: var(--crewcn-bg-bottom);
+  text-align: center;
+  font-size: 12px;
+  font-family: "新宋体", "NSimSun", "SimSun", serif;
+}
+
+.crewcn-root .totop {
+  width: 22px;
+  height: 82px;
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  margin-left: 498px;
+  z-index: 100;
+}
+
+.crewcn-root .totop a {
+  display: block;
+  width: 22px;
+  height: 82px;
+}
+
+.crewcn-root .topads {
+  margin: 0 auto;
+  overflow: hidden;
+  text-align: center;
+  top: 0;
+}
+
+/* Fixed bottom registration bar */
+.crewcn-root .bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 72px;
+  z-index: 10009;
+}
+
+.crewcn-root .bottom-bar .bottom-bar_box {
+  background: rgba(0, 0, 0, 0.8);
+  width: 100%;
+  padding-top: 12px;
+  height: 64px;
+  position: relative;
+}
+
+.crewcn-root .bottom-bar .bottom-bar_box .bottom-bar-con {
+  width: 960px;
+  margin: 0 auto;
+  position: relative;
+  font-family: "Microsoft YaHei", "微软雅黑", sans-serif;
+}
+
+.crewcn-root .bottom-bar .bottom-bar_box .bottom-bar-close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: block;
+  width: 32px;
+  height: 30px;
+  background: url("/sites/crewcn/images/list-bottom-bar.png") no-repeat 0 -50px;
+  cursor: pointer;
+  opacity: 1;
+  border: 0;
+}
+
+.crewcn-root .bottom-bar .bottom-bar_box .bottom-bar-con .bottom-bar-txt {
+  color: #ffffff;
+  font-size: 32px;
+  line-height: 48px;
+  float: left;
+  font-family: "Microsoft YaHei", "微软雅黑", sans-serif;
+}
+
+.crewcn-root .bottom-bar .bottom-bar_box .bottom-bar-con .bottom-bar-btn {
+  float: left;
+  display: inline-block;
+  width: 178px;
+  height: 48px;
+  line-height: 48px;
+  border: none;
+  color: #ffffff;
+  font-size: 18px;
+  font-family: "Microsoft YaHei", "微软雅黑", sans-serif;
+  background: url("/sites/crewcn/images/list-bottom-bar.png") no-repeat 0 0;
+  cursor: pointer;
+  outline: none;
+  text-decoration: none;
+  text-align: center;
+}
+
+.crewcn-root .bottom-bar .bottom-bar_box .bottom-bar-con .haved {
+  float: right;
+  color: #ffffff;
+  font: 16px / 50px "SimSun", "新宋体", serif;
+  text-decoration: underline;
+}
+
+/* Marquee animation for announcements */
+@keyframes crewcn-marquee-up {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+.crewcn-marquee-track {
+  animation: crewcn-marquee-up 14s linear infinite;
+}
+
+.crewcn-marquee-viewport:hover .crewcn-marquee-track {
+  animation-play-state: paused;
+}
+
+.crewcn-filter-banner {
+  background: #e3f0ff;
+  border-bottom: 1px solid #aad5ff;
+  padding: 5px 10px;
+  color: #00538a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.crewcn-filter-btn {
+  background: #ffffff;
+  border: 1px solid #0072e3;
+  color: #0072e3;
+  padding: 1px 8px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.crewcn-filter-btn:hover {
+  background: #0072e3;
+  color: #ffffff;
+}
+
+.crewcn-login-feedback {
+  font-size: 11px;
+  padding: 2px 6px;
+  text-align: center;
+  line-height: 1.4;
+}
