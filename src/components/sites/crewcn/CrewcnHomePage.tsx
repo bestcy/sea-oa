@@ -4,7 +4,6 @@ import React, { useState } from "react";
 import "./crewcn.css";
 import { CrewcnHeader } from "./CrewcnHeader";
 import { FixedOverlays } from "./FixedOverlays";
-import { FriendLinksAndFooter } from "./FriendLinksAndFooter";
 import { LeftSidebar, type SearchQuery } from "./LeftSidebar";
 import { RightMainColumn } from "./RightMainColumn";
 
@@ -54,12 +53,11 @@ export function CrewcnHomePage() {
                   </tr>
 
                   <tr>
-                    <td colSpan={3} height={5} />
+                    <td colSpan={3} height={12} />
                   </tr>
                 </tbody>
               </table>
 
-              <FriendLinksAndFooter />
               <FixedOverlays />
             </td>
           </tr>
